@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1A2E"/>
+      <stop offset="50%" style="stop-color:#2D2654"/>
+      <stop offset="100%" style="stop-color:#6C5CE7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6C5CE7"/>
+      <stop offset="100%" style="stop-color:#a29bfe"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="300" fill="url(#bg)"/>
+  <!-- Grid pattern -->
+  <g opacity="0.05" stroke="#6C5CE7" stroke-width="1">
+    <line x1="0" y1="50" x2="900" y2="50"/><line x1="0" y1="100" x2="900" y2="100"/>
+    <line x1="0" y1="150" x2="900" y2="150"/><line x1="0" y1="200" x2="900" y2="200"/>
+    <line x1="0" y1="250" x2="900" y2="250"/>
+    <line x1="150" y1="0" x2="150" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="450" y1="0" x2="450" y2="300"/><line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="750" y1="0" x2="750" y2="300"/>
+  </g>
+  <!-- Fingerprint icon -->
+  <g transform="translate(150, 150)" filter="url(#glow)" opacity="0.6">
+    <circle cx="0" cy="0" r="50" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M-20,-35 Q-35,-20 -35,5 Q-35,30 -15,40" fill="none" stroke="#a29bfe" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-5,-40 Q-25,-25 -25,5 Q-25,35 0,45" fill="none" stroke="#6C5CE7" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M10,-38 Q-10,-20 -10,8 Q-10,35 15,42" fill="none" stroke="#a29bfe" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M25,-30 Q5,-15 5,10 Q5,30 20,38" fill="none" stroke="#6C5CE7" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M32,-18 Q20,-5 20,15 Q20,28 28,33" fill="none" stroke="#a29bfe" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Incognito hat icon -->
+  <g transform="translate(750, 80)" opacity="0.3">
+    <ellipse cx="0" cy="0" rx="40" ry="12" fill="#6C5CE7"/>
+    <rect x="-25" y="-15" width="50" height="15" rx="3" fill="#6C5CE7"/>
+  </g>
+  <!-- Title text -->
+  <text x="450" y="125" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="42" font-weight="bold" fill="white" filter="url(#glow)">Free Anti-Detect Browser</text>
+  <text x="450" y="165" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" fill="#a29bfe">Manage Multiple Browser Profiles with Unique Fingerprints</text>
+  <!-- Feature pills -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#a29bfe">
+    <rect x="195" y="195" width="100" height="28" rx="14" fill="none" stroke="#6C5CE7" stroke-width="1" opacity="0.5"/>
+    <text x="245" y="214" text-anchor="middle" fill="#d0c9ff">Canvas</text>
+    <rect x="310" y="195" width="100" height="28" rx="14" fill="none" stroke="#6C5CE7" stroke-width="1" opacity="0.5"/>
+    <text x="360" y="214" text-anchor="middle" fill="#d0c9ff">WebGL</text>
+    <rect x="425" y="195" width="100" height="28" rx="14" fill="none" stroke="#6C5CE7" stroke-width="1" opacity="0.5"/>
+    <text x="475" y="214" text-anchor="middle" fill="#d0c9ff">WebRTC</text>
+    <rect x="540" y="195" width="100" height="28" rx="14" fill="none" stroke="#6C5CE7" stroke-width="1" opacity="0.5"/>
+    <text x="590" y="214" text-anchor="middle" fill="#d0c9ff">Proxy</text>
+  </g>
+  <!-- Bottom line -->
+  <rect x="200" y="260" width="500" height="2" rx="1" fill="url(#accent)" opacity="0.4"/>
+  <text x="450" y="285" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#6C5CE7" opacity="0.6">Chromium-Based " Open Source " Privacy First</text>
+</svg>
